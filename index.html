@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Avançado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Variáveis de Cores (Design System) */
+        :root {
+            --bg-principal: #0f172a;
+            --bg-secundario: #1e293b;
+            --texto-principal: #f8fafc;
+            --texto-secundario: #94a3b8;
+            --cor-accent: #3b82f6;
+            --cor-gradient: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            --borda: rgba(255, 255, 255, 0.1);
+            --transicao: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Tema Claro (Ativado via JS) */
+        [data-theme="light"] {
+            --bg-principal: #f1f5f9;
+            --bg-secundario: #ffffff;
+            --texto-principal: #0f172a;
+            --texto-secundario: #475569;
+            --cor-accent: #2563eb;
+            --borda: rgba(0, 0, 0, 0.1);
+        }
+
+        /* Resets Básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: --bg-principal; /* Fallback */
+            background: var(--bg-principal);
+            color: var(--texto-principal);
+            overflow-x: hidden;
+            transition: var(--transicao);
+        }
+
+        /* Barra de Navegação */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--borda);
+            z-index: 1000;
+            transition: var(--transicao);
+        }
+
+        [data-theme="light"] header {
+            background: rgba(241, 245, 249, 0.8);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background
